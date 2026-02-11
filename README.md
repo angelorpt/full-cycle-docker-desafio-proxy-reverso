@@ -15,7 +15,7 @@ docker compose up -d --build
 A cada nova atualização da página adiciona um nome aleatório no banco, e consequentemente na tela.
 
 ```
-http://localhost
+http://localhost:8080
 ```
 
 ## Limpar nomes da lista:
@@ -24,5 +24,5 @@ Embora não seja adequado aos padrões REST, foi criado um endpoint para limpar 
 Desta forma se torna mais simples a limpeza dos dados para novos testes.
 
 ```
-http://localhost/clear
+http://localhost:8080/clear
 ```
